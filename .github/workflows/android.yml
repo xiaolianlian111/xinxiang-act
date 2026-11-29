@@ -12,7 +12,7 @@ jobs:
       - name: Build and verify
         run: |
           set -eu
-          sdkmanager 'platforms;android-34' 'build-tools;34.0.0' >/dev/null
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" 'platforms;android-34' 'build-tools;34.0.0' >/dev/null
           t="$ANDROID_HOME/build-tools/34.0.0"
           p="$ANDROID_HOME/platforms/android-34/android.jar"
           mkdir -p build/{classes,assets,dex}
